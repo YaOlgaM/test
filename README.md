@@ -1,5 +1,3 @@
- # Hello,world!
+ # Hello!
 
- I study in Netology
-
- 14.10.2026
+## New title
