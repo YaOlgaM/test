@@ -2,5 +2,4 @@
 
  I study in Netology
 
- 14.10.26
- 
+ 14.10.2026
